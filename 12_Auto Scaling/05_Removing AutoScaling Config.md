@@ -1,0 +1,1 @@
+At this point, we can remove the auto scaling configuration for our customer service. So let's go to um Customer service X customer service update service. Scroll down Auto Scaling. Let's uncheck this and update.
